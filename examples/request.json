@@ -1,0 +1,27 @@
+{
+  "calibration": [
+    {"id":"cal-00","features":[0.00,0.000,0.4794],"observed":0.20,"predicted":0.25},
+    {"id":"cal-01","features":[0.05,0.003,0.5227],"observed":0.30,"predicted":0.325},
+    {"id":"cal-02","features":[0.10,0.010,0.5646],"observed":0.40,"predicted":0.40},
+    {"id":"cal-03","features":[0.15,0.023,0.6052],"observed":0.50,"predicted":0.475},
+    {"id":"cal-04","features":[0.20,0.040,0.6442],"observed":0.60,"predicted":0.55},
+    {"id":"cal-05","features":[0.25,0.063,0.6816],"observed":0.575,"predicted":0.625},
+    {"id":"cal-06","features":[0.30,0.090,0.7174],"observed":0.675,"predicted":0.70},
+    {"id":"cal-07","features":[0.35,0.123,0.7513],"observed":0.775,"predicted":0.775},
+    {"id":"cal-08","features":[0.40,0.160,0.7833],"observed":0.875,"predicted":0.85},
+    {"id":"cal-09","features":[0.45,0.203,0.8134],"observed":0.975,"predicted":0.925},
+    {"id":"cal-10","features":[0.50,0.250,0.8415],"observed":0.95,"predicted":1.00},
+    {"id":"cal-11","features":[0.55,0.303,0.8674],"observed":1.05,"predicted":1.075}
+  ],
+  "query": {
+    "id": "query-001",
+    "features": [0.48, 0.2304, 0.8305],
+    "predicted": 0.97
+  },
+  "config": {
+    "alpha": 0.1,
+    "neighbors": 3,
+    "abstain_ood_ratio": 3.0,
+    "shift_inflation": 0.75
+  }
+}
