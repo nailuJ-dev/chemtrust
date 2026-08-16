@@ -2,6 +2,7 @@
 resolver = "2"
 members = [
   "crates/chemtrust-core",
+  "crates/chemtrust-cli",
 ]
 
 [workspace.package]
